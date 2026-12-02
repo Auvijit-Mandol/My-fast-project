@@ -18,6 +18,15 @@ window.TOP_PICKS = [
 // ============================================================
 window.RESOURCE_CATEGORIES = [
   {
+  id: "national-university", name: "National University", icon: "NU", subtitle: "National University Essential",
+  description: "National University learning resources.",
+  resources: [
+   { title: "Current NU Result", tag: "", description: "Current NU Result", url: "https://result.nu.ac.bd/", keywords: "" },
+   { title: "NU Results", tag: "", description: "NU Previous all Results", url: "https://results.nu.ac.bd/ ", keywords: "" },
+   { title: "NU CGPA Calculator", tag: "", description: "NU Cgpa Calculator", url: "https://share.google/ukjtjHfs7qWlKF5Ah", keywords: "" }
+  ]
+},
+  {
     id: "english", name: "English", icon: "Aa", subtitle: "Language & IELTS",
     description: "Improve your English and prepare for IELTS.",
     resources: [
@@ -116,6 +125,7 @@ window.RESOURCE_CATEGORIES = [
     id: "tools", name: "Handy Tools", icon: "⚙", subtitle: "Everyday utilities",
     description: "Free tools that save time on everyday tasks.",
     resources: [
+      { title: "Random-Email", tag: "Random E-mail Generator", description: "Random E mail Generator", url: "https://www.emailnator.com/ ", keywords: "Random E mail Generator" },
       { title: "TypingClub", tag: "Typing", description: "Practice typing with structured lessons.", url: "https://www.typingclub.com/", keywords: "typing practice keyboard" },
       { title: "iFixit", tag: "Repair", description: "Guides to fix PCs, laptops and phones.", url: "https://www.ifixit.com/", keywords: "repair fix pc laptop mobile" },
       { title: "Vocal Remover", tag: "Audio", description: "Separate vocals and music from a song, no login.", url: "https://vocalremover.org/", keywords: "audio vocal remover music karaoke" },
@@ -144,7 +154,8 @@ window.RESOURCE_CATEGORIES = [
       { title: "Car Games", tag: "Driving", description: "Relaxing endless driving.", url: "https://nfsuz.xyz", keywords: "driving relax game" },
       { title: "BuildIt", tag: "Minecraft", description: "Learn to build anything in Minecraft.", url: "https://builditapp.com", keywords: "minecraft build" },
     { title: "Free Game Asset", tag: "G Asset", description: "", url: " https://itch.io/game-assets/free", keywords: "" },
-    { title: "Free Game Asset", tag: "G Asset", description: "", url: "https://craftpix.net/sets/ ", keywords: "" }
+    { title: "Free Game Asset", tag: "G Asset", description: "", url: "https://craftpix.net/sets/ ", keywords: "" },
+      { title: "Free 3d Model Generator", tag: "", description: "Free 3d Model Generator", url: "https://studio.tripo3d.ai/", keywords: "" }
     ]
   },
   {
